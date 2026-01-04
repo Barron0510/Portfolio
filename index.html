@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Baron Pogi — Modern Responsive Site</title>
+    <meta name="description" content="A clean, responsive website template." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#home">Prince Barron<span> Rosendal</span></a>
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">☰</button>
+        <ul id="nav-menu" class="nav__menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about-skills">About</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+          <li><a href="#work">Project</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="home" class="hero">
+      <div class="container hero__content" style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
+        <div style="flex:1 1 320px; min-width:260px;">
+          <div class="animated-headline">I'm yours, Prince Barron</div>
+          <p>It's My Personal Portfolio!!!</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#work">View Work</a>
+            <a class="btn" href="resume.pdf" download>My CV</a>
+          </div>
+        </div>
+        <!-- Profile picture slot: replace src with your own image (e.g. assets/profile.jpg) -->
+        <div style="flex:0 0 260px; text-align:center; display: flex; justify-content: center; align-items: center;">
+          <div class="profile-aura" style="display: flex; justify-content: center; align-items: center;">
+            <img src="barronhome.png" alt="Your profile picture" class="profile-img" />
+          </div>
+          <div style="color:#9aa4b2;font-size:1.05em;margin-top:12px;"></div>
+        </div>
+      </div>
+      <div class="hero__bg" aria-hidden="true"></div>
+    </main>
+
+    <!-- About Me & Skills Tab Section -->
+    <section id="about-skills" class="section">
+      <div class="container">
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="about">About Me</button>
+          <button class="tab-btn" data-tab="skills">Skills</button>
+        </div>
+        <div class="tab-content">
+          <div class="tab-panel active" id="tab-about">
+            <div class="grid-2">
+              <div>
+                <h2>About Me</h2>
+                <p>
+                  Hi, I'm Prince Barron Rosendal. I am a responsible and positive person who enjoys learning new things. I work well with others, but I can also do tasks on my own. I try to stay calm under pressure and always do my best to communicate and understand people.
+                </p>
+                <ul class="checklist">
+                  <li>Dancer</li>
+                  <li>Good in Analyzing Tasks</li>
+                  <li>Problem Solver</li>
+                  <li>Continuous Learner</li>
+                </ul>
+              </div>
+              <div style="display: flex; justify-content: center; align-items: center;">
+                <img src="about me.png" alt="Prince Barron Rosendal" style="width:320px;height:320px;object-fit:cover;border-radius:16px;box-shadow:0 4px 24px #0002;" />
+              </div>
+            </div>
+          </div>
+          <div class="tab-panel" id="tab-skills">
+            <div class="cards grid-3">
+              <article class="card">
+                <h3>Front-End Development</h3>
+                <p>HTML, CSS, JavaScript</p>
+              </article>
+              <article class="card">
+                <h3>Back-End Development</h3>
+                <p>PHP, MySQL</p>
+              </article>
+              <article class="card">
+                <h3>Other Skills</h3>
+                <p>Problem Solving, Communication</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="container">
+        <h2 class="center">Project</h2>
+        <div class="gallery">
+          <figure class="gallery__item">
+            <img src="Project 1.png" alt="Sample project one" loading="lazy" />
+            <figcaption>OJT Monitoring</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="Project 2.jpg" alt="Sample project two" loading="lazy" />
+            <figcaption>BlockIt</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="Project 3.png" alt="Sample project three" loading="lazy" />
+            <figcaption>Others</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="certificates" class="section">
+      <div class="container">
+        <h2 class="center">Certificates</h2>
+        <div class="cards grid-3">
+          
+          <article class="card">
+            <img src="C5.png" alt="Certificate 1" style="width:100%;border-radius:8px;object-fit:cover;max-height:200px;" />
+            <h3></h3>
+            <p></p>
+          </article>
+          <article class="card">
+            <img src="C2.jpg" alt="Certificate 2" style="width:100%;border-radius:8px;object-fit:cover;max-height:200px;" />
+            <h3></h3>
+            <p></p>
+          </article>
+          <article class="card">
+            <img src="C3.jpg" alt="Certificate 3" style="width:100%;border-radius:8px;object-fit:cover;max-height:200px;" />
+            <h3></h3>
+            <p></p>
+          </article>
+          <article class="card">
+            <img src="C4.jpg" alt="Certificate 4" style="width:100%;border-radius:8px;object-fit:cover;max-height:200px;" />
+            <h3></h3>
+            <p></p>
+          </article>
+         <article class="card">
+            <img src="C1.jpg" alt="Certificate 4" style="width:100%;border-radius:8px;object-fit:cover;max-height:200px;" />
+            <h3></h3>
+            <p></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container grid-2">
+        <div>
+          <h2>Contact</h2>
+          <p>Drop a message and I’ll get back to you soon.</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> princebarron.rosendal@lspu.edu.ph</li>
+            <li><strong>Number:</strong> 09919676582</li>
+            <li><strong>Location:</strong> Sta. Maria, Laguna</li>
+          </ul>
+        </div>
+        <form class="form" name="contact" id="contact-form" novalidate>
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="Email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="How can I help?" required></textarea>
+          </label>
+          <button type="submit" class="btn btn--primary">Send</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Baron Pogi. All rights reserved.</p>
+        <a href="#home" class="to-top" aria-label="Back to top">↑</a>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>
